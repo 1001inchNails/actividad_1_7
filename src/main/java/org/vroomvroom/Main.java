@@ -9,6 +9,8 @@ import java.util.concurrent.Future;
 
 public class Main {
     public static void main(String[] args) {
+
+        // pool
         ExecutorService executor = Executors.newFixedThreadPool(2);
 
         // input list
@@ -39,6 +41,6 @@ public class Main {
 
         // close executor
         executor.shutdown();
-        System.out.println("\n✅ Job is done. Very good y tira pa casa");
+        System.out.println("\nJob is done. Very good y tira pa casa");
     }
 }

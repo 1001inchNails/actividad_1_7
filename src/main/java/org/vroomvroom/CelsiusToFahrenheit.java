@@ -12,7 +12,7 @@ public class CelsiusToFahrenheit implements Callable<Double> {
 
     @Override
     public Double call() throws Exception {
-        Double result = celsius * (9.0/5.0) +32;
+        Double result = celsius * (9.0/5.0) +32;    // .0 to make it Double
         Thread.sleep(500);
         return result;
     }
